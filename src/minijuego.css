@@ -64,7 +64,15 @@
   border-radius: 8px;
 }
 
-.juego small { display: block; margin: 10px 0; font-size: 14px; }
+#avisoAlias {
+  display: block;
+  margin: 12px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fff0c2;
+  color: #654400;
+  font-size: 14px;
+}
 .clasificacion { border-top: 1px solid #ccd1df; padding-top: 12px; }
 .clasificacion h3 { margin: 0; }
 .clasificacion ol { margin: 0; padding: 0; max-height: 180px; overflow: auto; }

@@ -156,13 +156,16 @@ export default function Minijuego({ cerrar }) {
           <form onSubmit={evento => { evento.preventDefault(); accion.current() }}>
             <label htmlFor="alias">Alias público</label>
             <input id="alias" ref={entrada} value={nombre} maxLength={16} required placeholder="Tu nombre"
+              aria-describedby="avisoAlias"
               onChange={evento => {
                 evento.target.setCustomValidity('')
                 setNombre(evento.target.value)
               }} />
             <button className="boton">{estado === 'inicio' ? 'Jugar' : 'Volver a jugar'}</button>
           </form>
-          <small>Usa un apodo. Si alguien usa el mismo, compartiréis el récord.</small>
+          <small id="avisoAlias">
+            <b>⚠ Elige un alias propio.</b> No hay cuentas. Si usas el alias de otra persona, tu puntuación puede mejorar su récord.
+          </small>
           <Clasificacion tabla={tabla} nombre={nombre} refrescar={() => {
             const alias = nombre.trim().normalize()
             const guardado = localStorage.getItem('saltos:' + clave(alias))
