@@ -1,6 +1,8 @@
-import React from 'react'
+import React, { useState } from 'react'
+import Minijuego from './Minijuego'
 
 export default function Inicio({ verProyectos }) {
+  const [jugando, setJugando] = useState(false)
   return (
     <section className="inicio">
       <div>
@@ -9,7 +11,11 @@ export default function Inicio({ verProyectos }) {
         <p>Estudio Desarrollo de Aplicaciones Web y formo parte de DigitalEvolution. Creo herramientas sencillas para estudiar, diseñar y organizar el día.</p>
         <button className="boton" onClick={verProyectos}>Ver mis proyectos →</button>
       </div>
-      <img src="/ordenador.svg" alt="" />
+      <button className="abrirJuego" onClick={() => setJugando(true)}>
+        <img src="/ordenador.svg" alt="" />
+        Jugar a Salta el bug ↗
+      </button>
+      {jugando && <Minijuego cerrar={() => setJugando(false)} />}
     </section>
   )
 }

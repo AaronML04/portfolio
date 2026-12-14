@@ -1,0 +1,81 @@
+.juego {
+  width: min(680px, 85vw);
+  box-sizing: border-box;
+  background: #fffdf7;
+  color: #152149;
+  border: 2px solid;
+  border-radius: 20px;
+  padding: clamp(14px, 3vw, 26px);
+  text-align: center;
+}
+
+.juego::backdrop { background: #10193dbb; }
+
+.barraJuego {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font: bold 16px monospace;
+}
+
+.barraJuego h2 { margin: 0; }
+
+.barraJuego button {
+  background: #e6ecff;
+  color: #152149;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.juego canvas {
+  display: block;
+  width: 100%;
+  image-rendering: pixelated;
+  border-radius: 10px;
+  touch-action: none;
+  cursor: pointer;
+}
+
+.juego p {
+  margin: 14px auto;
+  font-size: 16px;
+}
+
+.juego .boton { padding: 10px 24px; }
+
+.juego form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.juego input {
+  font: inherit;
+  width: 155px;
+  padding: 8px;
+  border: 1px solid #69748c;
+  border-radius: 8px;
+}
+
+.juego small { display: block; margin: 10px 0; font-size: 14px; }
+.clasificacion { border-top: 1px solid #ccd1df; padding-top: 12px; }
+.clasificacion h3 { margin: 0; }
+.clasificacion ol { margin: 0; padding: 0; max-height: 180px; overflow: auto; }
+.clasificacion li {
+  display: grid;
+  grid-template-columns: 36px 1fr auto;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  padding: 8px;
+  border-radius: 8px;
+}
+.clasificacion strong { text-align: left; overflow-wrap: anywhere; }
+.miMarca { background: #e6ecff; color: #2945ce; }
