@@ -38,6 +38,7 @@ export default function Proyectos() {
         <div>
           <h2>CV-WEB</h2>
           <p>Mi currículum interactivo con experiencia, estudios, idiomas y opción de descargarlo en PDF.</p>
+          <a href="https://aaronml04.github.io/CV-WEB/">Abir CV</a>
           <a href="https://github.com/AaronML04/CV-WEB">Ver CV-WEB en GitHub ↗</a>
         </div>
       </article>
