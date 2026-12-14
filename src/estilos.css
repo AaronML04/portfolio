@@ -70,6 +70,24 @@ main {
   min-height: 55vh;
 }
 
+/* Cada sección aparece suavemente al entrar en pantalla. */
+@media (prefers-reduced-motion: no-preference) {
+  main > section {
+    animation: aparecer 250ms ease-out;
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 h1 {
   font-size: 54px;
   line-height: 1.1;
