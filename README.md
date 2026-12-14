@@ -14,9 +14,3 @@ Abre la carpeta portfolio en Visual Studio Code. En Terminal → Nueva terminal,
 - **src/main.jsx** arranca React.
 - **src/estilos.css** controla colores, tamaños y distribución.
 
-## Para completar el ejercicio cuando decidas publicar
-
-1. Usa el correo del centro para tus cuentas de GitHub y Netlify. Crea un repositorio público vacío en GitHub. Desde la carpeta del proyecto ejecuta `git remote add origin URL_DEL_REPOSITORIO` sustituyendo la URL y después `git push -u origin main`. Si partes del ZIP, primero ejecuta `git init -b main`, `git add .` y `git commit -m "Portfolio inicial"`.
-2. En Netlify importa ese repositorio desde GitHub y selecciona main. El archivo netlify.toml ya indica que debe ejecutar `npm run build` y publicar la carpeta dist. Cada vez que subas cambios a main se actualizará la web.
-3. Activa la detección de formularios en Netlify Forms y vuelve a desplegar. La copia oculta en index.html permite detectar el formulario boletin. Prueba a suscribirte con tu correo y comprueba que aparece en Forms. En local el formulario solo muestra un aviso.
-4. Cada mes redacta el boletín y envíalo a los suscriptores usando copia oculta para proteger sus direcciones. El envío es manual. Entrega los enlaces del repositorio y de la web publicada.
