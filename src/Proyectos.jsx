@@ -41,15 +41,6 @@ export default function Proyectos() {
           <a href="https://github.com/AaronML04/CV-WEB">Ver CV-WEB en GitHub ↗</a>
         </div>
       </article>
-
-      <article className="proyecto">
-        <div className="sin-captura">Vista previa pendiente</div>
-        <div>
-          <h2>Web comercial</h2>
-          <p>Proyecto de clase en desarrollo. De momento he preparado la estructura inicial en HTML.</p>
-          <a href="https://github.com/AaronML04/web-comercial">Ver Web comercial en GitHub ↗</a>
-        </div>
-      </article>
     </section>
   )
 }
