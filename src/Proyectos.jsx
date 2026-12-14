@@ -32,6 +32,24 @@ export default function Proyectos() {
           <a href="https://github.com/AaronML04/tasklist">Ver TaskList en GitHub ↗</a>
         </div>
       </article>
+
+      <article className="proyecto">
+        <img src="/cv-web.png" alt="Portada del currículum de Aaron con su foto y las secciones del CV" />
+        <div>
+          <h2>CV-WEB</h2>
+          <p>Mi currículum interactivo con experiencia, estudios, idiomas y opción de descargarlo en PDF.</p>
+          <a href="https://github.com/AaronML04/CV-WEB">Ver CV-WEB en GitHub ↗</a>
+        </div>
+      </article>
+
+      <article className="proyecto">
+        <div className="sin-captura">Vista previa pendiente</div>
+        <div>
+          <h2>Web comercial</h2>
+          <p>Proyecto de clase en desarrollo. De momento he preparado la estructura inicial en HTML.</p>
+          <a href="https://github.com/AaronML04/web-comercial">Ver Web comercial en GitHub ↗</a>
+        </div>
+      </article>
     </section>
   )
 }

@@ -122,10 +122,20 @@ article {
   padding-top: 28px;
 }
 
-.proyecto img {
+.proyecto img, .sin-captura {
   width: 240px;
   max-width: 100%;
   border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.sin-captura {
+  aspect-ratio: 720 / 580;
+  display: grid;
+  place-items: center;
+  background: #e6ecff;
+  color: #2945ce;
+  font-size: 15px;
 }
 
 .proyecto h2 {
