@@ -187,6 +187,13 @@ article {
   font-size: 15px;
 }
 
+.proyecto .enlaces {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
 .proyecto h2 {
   margin: 0;
 }
