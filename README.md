@@ -10,7 +10,7 @@ Abre la carpeta portfolio en Visual Studio Code. En Terminal → Nueva terminal,
 - **src/Proyectos.jsx** contiene tres bloques de tipo article. Copia uno para añadir otro proyecto y cambia su nombre, descripción y enlace.
 - **src/Contacto.jsx** muestra tu dirección y abre el programa de correo.
 - **src/Newsletter.jsx** contiene la suscripción y un ejemplo de boletín.
-- **src/App.jsx** muestra el menú y decide qué página abrir según el enlace pulsado.
+- **src/App.jsx** usa `useState` para recordar qué sección muestra el menú. Al recargar se vuelve a Inicio.
 - **src/main.jsx** arranca React.
 - **src/estilos.css** controla colores, tamaños y distribución.
 
