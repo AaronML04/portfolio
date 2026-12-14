@@ -24,7 +24,6 @@ export default function Newsletter() {
       <article>
         <h2>Ejemplo de boletín · Focus</h2>
         <p>¿Te cuesta empezar a estudiar? Elige una sola tarea y dedica 25 minutos a completarla con <a href="https://github.com/AaronML04/focus">Focus</a>.</p>
-        <p>Consejo para tu web: usa botones para realizar acciones y enlaces para ir a otra página.</p>
       </article>
     </section>
   )
